@@ -59,9 +59,3 @@ incidence that differs between the curve files or from the formatted table, a
 P for nonlinearity that differs from the model output, or an unexpected
 category label.
 
-## AI assistance
-
-The plotting code was written with the help of an AI assistant (Claude,
-Anthropic). The authors performed all statistical analyses, checked every value
-shown in the figure against the analysis output, and take full responsibility
-for its content.
