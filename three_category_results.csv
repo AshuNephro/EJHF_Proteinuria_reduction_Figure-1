@@ -1,0 +1,4 @@
+"category","n","events","person_years","rate_per_1000py","median_followup_y","hr_unadjusted","hr_adj_cause_specific","p_adj_cause_specific","hr_adj_fine_gray","p_adj_fine_gray"
+"Increase (reference)",866,110,8898,"12.4 (10.2-14.9)",12.2,"1.00 (reference)","1.00 (reference)","","1.00 (reference)",""
+"Reduction <30%",299,37,3285,"11.3 (7.9-15.5)",12.8,"0.93 (0.64-1.35)","0.82 (0.55-1.23)","0.342","0.90 (0.62-1.32)","0.602"
+"Reduction >=30%",394,37,4221,"8.8 (6.2-12.1)",12.5,"0.74 (0.51-1.08)","0.59 (0.39-0.88)","0.010","0.64 (0.43-0.94)","0.023"
